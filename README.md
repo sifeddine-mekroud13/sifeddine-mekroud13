@@ -17,6 +17,8 @@ I design controllers, validate them in simulation, then take them to real hardwa
 
 Also: RL locomotion for a Unitree Go1 at the IBISC lab, deployed on the real robot ([video](https://drive.google.com/drive/folders/1KnbtlJ9zQqbEdtKtn24zX3GuOyihPNEv?usp=drive_link)), and a [Springer paper](https://doi.org/10.1007/978-3-031-80301-7_37) on drone-based pipeline leak detection.
 
+I also handled the onboard electronics of **Stallion**, a collaborative VTOL fixed-wing drone built for autonomous navigation: a tilt-rotor tricopter (two tilting front motors, one tail motor, V-tail) running the PX4 autopilot. My part was integrating and wiring the onboard electronics around PX4.
+
 ## Skills
 
 - **Control:** PID, MPC, LQR, MPPI, system identification, Kalman filters (EKF, UKF)
