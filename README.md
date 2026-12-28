@@ -1,4 +1,4 @@
-<img src="images/banner-v2.svg" alt="Sifeddine Mekroud, robotics and AI engineer" width="100%">
+<img src="images/banner-v3.svg" alt="Sifeddine Mekroud, physical AI engineer" width="100%">
 
 <p align="center">
 <a href="https://www.linkedin.com/in/sifeddine-mekroud-67b4aa23a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn"></a>
@@ -7,12 +7,16 @@
 <a href="https://doi.org/10.1007/978-3-031-80301-7_37"><img src="https://img.shields.io/badge/Springer_paper-12304a?style=flat-square" alt="Springer paper"></a>
 </p>
 
-Robotics and AI engineer, M2 MMVAI (Mechatronics, Machine Vision and AI) at Université Paris-Saclay, after a Master's in Control Engineering.
-I build physical AI end to end: robot learning (RL, imitation, sim-to-real) in Isaac Lab and MuJoCo, real-time control on the robot, ROS 2 integration and digital twins.
+Physical AI engineer in training: M2 MMVAI (Mechatronics, Machine Vision and AI) at Université Paris-Saclay, after a Master's in Control Engineering.
+I build robots that learn in simulation and act in the real world: robot learning, world models for planning, and sim-to-real deployment on real hardware.
 
 **Looking for a 6-month end-of-studies internship from February 2027** in robotics, robot learning, control or physical AI.
 
 **Currently:** RL locomotion on the Go1 at the IBISC lab (next: a backflip) · world models for fast, precise docking · M2 coursework in Paris.
+
+## What I work on
+
+<img src="images/pillars.svg" alt="Robot learning, world models and planning, sim-to-real deployment" width="100%">
 
 ## Highlights
 
