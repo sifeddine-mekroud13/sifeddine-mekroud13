@@ -1,4 +1,4 @@
-<img src="images/banner-v3.svg" alt="Sifeddine Mekroud, physical AI engineer" width="100%">
+<img src="images/banner.png" alt="Sifeddine Mekroud, physical AI engineer" width="100%">
 
 <p align="center">
 <a href="https://www.linkedin.com/in/sifeddine-mekroud-67b4aa23a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn"></a>
@@ -26,8 +26,9 @@ I build robots that learn in simulation and act in the real world: robot learnin
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://drive.google.com/drive/folders/1KnbtlJ9zQqbEdtKtn24zX3GuOyihPNEv?usp=drive_link"><img src="images/go1.png" alt="Unitree Go1: RL from simulation to the real robot" width="100%"></a><br><b><a href="https://drive.google.com/drive/folders/1KnbtlJ9zQqbEdtKtn24zX3GuOyihPNEv?usp=drive_link">Unitree Go1: RL from simulation to the real robot</a></b><br>Recurrent PPO in Isaac Lab on 4,096 robots, rule-based gait constraints, real-time C++ on the onboard Jetson. On hardware: 106 % of the commanded turn rate vs 75 % for the stock controller.</td>
-<td width="50%" valign="top"><a href="https://github.com/sifeddine-mekroud13/g1-punch-slip"><img src="images/g1.gif" alt="Unitree G1 humanoid: live punch slipping and voice commands" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/g1-punch-slip">Unitree G1 humanoid: live punch slipping and voice commands</a></b><br>Webcam pose + on-device speech drive a whole-body tracking policy through a state machine. 76 slips in 167 s with 0 falls, 38 ms from camera frame to command, all on a laptop CPU.</td>
+<td width="33%" valign="top"><a href="https://drive.google.com/drive/folders/1KnbtlJ9zQqbEdtKtn24zX3GuOyihPNEv?usp=drive_link"><img src="images/go1_isaac.gif" alt="Go1: RL locomotion in Isaac Lab" width="100%"></a><br><b><a href="https://drive.google.com/drive/folders/1KnbtlJ9zQqbEdtKtn24zX3GuOyihPNEv?usp=drive_link">Go1: RL locomotion in Isaac Lab</a></b><br>Recurrent PPO on 4,096 parallel robots, rule-based gait constraints instead of hand-tuned rewards. Deployed on the real Go1: 106 % of the commanded turn rate vs 75 % for the stock controller.</td>
+<td width="33%" valign="top"><a href="https://drive.google.com/drive/folders/1KnbtlJ9zQqbEdtKtn24zX3GuOyihPNEv?usp=drive_link"><img src="images/go1_mujoco.gif" alt="Go1: sim-to-sim check in MuJoCo" width="100%"></a><br><b><a href="https://drive.google.com/drive/folders/1KnbtlJ9zQqbEdtKtn24zX3GuOyihPNEv?usp=drive_link">Go1: sim-to-sim check in MuJoCo</a></b><br>The same policy, unchanged, in a second simulator with a learned actuator model: 0.12 m/s velocity error and 0 falls before going to hardware.</td>
+<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/g1-punch-slip"><img src="images/g1.gif" alt="G1 humanoid: live punch slipping" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/g1-punch-slip">G1 humanoid: live punch slipping</a></b><br>Webcam pose and on-device speech drive a whole-body tracking policy. 76 slips in 167 s with 0 falls, real time on a laptop CPU.</td>
 </tr>
 </table>
 
@@ -56,9 +57,8 @@ I build robots that learn in simulation and act in the real world: robot learnin
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/Quadrotor-STM32-Flight-Control"><img src="images/quad.jpg" alt="Quadrotor flight controller" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/Quadrotor-STM32-Flight-Control">Quadrotor flight controller</a></b><br>Bare-metal STM32F411, IMU fusion, attitude control</td>
-<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/stallion-vtol"><img src="images/stallion.jpg" alt="Stallion tilt-rotor VTOL" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/stallion-vtol">Stallion tilt-rotor VTOL</a></b><br>Onboard electronics integration, ArduPilot QuadPlane</td>
-<td width="33%" valign="top"><a href="https://doi.org/10.1007/978-3-031-80301-7_37"><img src="images/leak.png" alt="Pipeline leak detection drone" width="100%"></a><br><b><a href="https://doi.org/10.1007/978-3-031-80301-7_37">Pipeline leak detection drone</a></b><br>BSc project, published by Springer (IC-AIRES 2024)</td>
+<td width="50%" valign="top"><a href="https://github.com/sifeddine-mekroud13/Quadrotor-STM32-Flight-Control"><img src="images/quad.jpg" alt="Quadrotor flight controller" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/Quadrotor-STM32-Flight-Control">Quadrotor flight controller</a></b><br>Bare-metal STM32F411, IMU fusion, attitude control. Drone of my BSc project, published by Springer.</td>
+<td width="50%" valign="top"><a href="https://github.com/sifeddine-mekroud13/stallion-vtol"><img src="images/stallion.jpg" alt="Stallion tilt-rotor VTOL" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/stallion-vtol">Stallion tilt-rotor VTOL</a></b><br>Onboard electronics integration, ArduPilot QuadPlane</td>
 </tr>
 </table>
 
