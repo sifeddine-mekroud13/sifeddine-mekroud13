@@ -19,12 +19,14 @@ Also: RL locomotion for a Unitree Go1 at the IBISC lab, deployed on the real rob
 
 ### Stallion VTOL drone
 
-I handled the onboard electronics of **Stallion**, a collaborative VTOL fixed-wing drone built for autonomous navigation: a tilt-rotor tricopter (two tilting front motors, one tail motor, V-tail) running the PX4 autopilot. My part was integrating and wiring the onboard electronics around PX4.
+Electronics integration on **Stallion**, a collaborative tilt-rotor VTOL fixed-wing drone for autonomous navigation, running PX4: two tilting front motors and a tail motor for vertical take-off and landing, then fixed-wing cruise. I integrated and wired the onboard electronics around the PX4 flight controller.
 
 <p>
   <img src="stallion/stallion_flight.jpg" alt="Stallion VTOL in flight" width="62%">
   <img src="stallion/stallion_build.jpg" alt="Stallion fuselage during assembly" width="30%">
 </p>
+
+**[Full project page with configuration details and more photos](https://github.com/sifeddine-mekroud13/sifeddine-mekroud13/tree/main/stallion)**
 
 ## Skills
 
