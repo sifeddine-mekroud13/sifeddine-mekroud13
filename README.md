@@ -62,6 +62,18 @@ I build robots that learn in simulation and act in the real world: robot learnin
 </tr>
 </table>
 
+## ISCraft: first robotic arm competition for students in Algeria
+
+As president of the Inelectronics Student Club (120+ members, IGEE), I co-organised **ISCraft 2025**, the first robotic arm competition for university students in Algeria. Teams of up to 4 built custom arms (no kits) that had to work **fully autonomously** on a 1 m × 1 m arena: vision-based colour sorting, screw driving, pyramid building and writing "ISC" with a painting tool, under a TRON-inspired design theme. I also ran ROS 2 workshops for the club.
+
+<table>
+<tr>
+<td width="33%" valign="top"><img src="images/isc_comp.jpg" alt="Screw-driving challenge" width="100%"><br><b>Screw-driving challenge</b><br>Arms had to drive two screws to depth (5 mm pitch), ideally with a dedicated gripper</td>
+<td width="33%" valign="top"><img src="images/isc_arm.jpg" alt="Pyramid-building challenge" width="100%"><br><b>Pyramid-building challenge</b><br>Autonomous stacking of a three-layer pyramid from loose blocks, judged on placement and balance</td>
+<td width="33%" valign="top"><img src="images/isc_screw.jpg" alt="The club's competition arm" width="100%"><br><b>The club's competition arm</b><br>Servo-driven arm with 3D-printed links and swappable grippers, built by the ISC team</td>
+</tr>
+</table>
+
 ## Skills
 
 <table>
