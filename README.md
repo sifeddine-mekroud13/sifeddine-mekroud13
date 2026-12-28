@@ -1,4 +1,10 @@
-# Sifeddine Mekroud
+<img src="images/banner.svg" alt="Sifeddine Mekroud, control and robotics engineer" width="100%">
+
+<p align="center">
+<a href="https://www.linkedin.com/in/sifeddine-mekroud-67b4aa23a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn"></a>
+<a href="mailto:sifeddinemekroud13@gmail.com"><img src="https://img.shields.io/badge/Email-12304a?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://doi.org/10.1007/978-3-031-80301-7_37"><img src="https://img.shields.io/badge/Springer_paper-12304a?style=flat-square" alt="Springer paper"></a>
+</p>
 
 Control and robotics engineer. M2 MMVAI (Mechatronics, Machine Vision and AI) at Université Paris-Saclay, after a Master's in Control Engineering.
 I design controllers, validate them in simulation, then take them to real hardware: drones, legged robots, industrial arms.
@@ -32,19 +38,21 @@ Also: RL locomotion for a Unitree Go1 at the IBISC lab, deployed on the real rob
 Onboard electronics of **Stallion**, a 3D-printed tilt-rotor VTOL fixed-wing UAV running ArduPilot (QuadPlane), built for vision-based precision landing: two tilting front motors and a tail motor for vertical take-off and landing, then fixed-wing cruise. I integrated and wired the flight controller, GNSS and compass, propulsion, tilt servos, radio link and Raspberry Pi companion computer.
 
 <p>
-  <img src="https://raw.githubusercontent.com/sifeddine-mekroud13/stallion-vtol/main/stallion_top.jpg" alt="Stallion VTOL, top view" width="55%">
-  <img src="https://raw.githubusercontent.com/sifeddine-mekroud13/stallion-vtol/main/stallion_build.jpg" alt="Stallion fuselage during assembly" width="30%">
+  <img src="images/stallion_top.jpg" alt="Stallion VTOL, top view" width="62%">
+  <img src="images/stallion_build.jpg" alt="Stallion fuselage during assembly" width="36%">
 </p>
 
 **[Project repo: hardware, wiring and integration notes](https://github.com/sifeddine-mekroud13/stallion-vtol)**
 
 ## Skills
 
-- **Control:** PID, MPC, LQR, MPPI, system identification, Kalman filters (EKF, UKF)
-- **Robotics:** ROS 2, MoveIt 2, ArduPilot, MuJoCo, Isaac Lab, Gazebo
-- **Learning:** reinforcement learning (PPO, SAC, TD3), imitation learning, PyTorch, JAX
-- **Embedded:** STM32, C++, Jetson, Raspberry Pi
-- **Languages:** English (C1), French, Arabic
+<table>
+<tr><td><b>Control</b></td><td><img src="https://img.shields.io/badge/PID-12304a?style=flat-square" alt="PID"> <img src="https://img.shields.io/badge/MPC-12304a?style=flat-square" alt="MPC"> <img src="https://img.shields.io/badge/LQR-12304a?style=flat-square" alt="LQR"> <img src="https://img.shields.io/badge/MPPI-12304a?style=flat-square" alt="MPPI"> <img src="https://img.shields.io/badge/System_identification-12304a?style=flat-square" alt="System identification"> <img src="https://img.shields.io/badge/EKF-12304a?style=flat-square" alt="EKF"> <img src="https://img.shields.io/badge/UKF-12304a?style=flat-square" alt="UKF"></td></tr>
+<tr><td><b>Robotics</b></td><td><img src="https://img.shields.io/badge/ROS_2-12304a?style=flat-square&logo=ros&logoColor=white" alt="ROS 2"> <img src="https://img.shields.io/badge/MoveIt_2-12304a?style=flat-square" alt="MoveIt 2"> <img src="https://img.shields.io/badge/PX4-12304a?style=flat-square" alt="PX4"> <img src="https://img.shields.io/badge/ArduPilot-12304a?style=flat-square" alt="ArduPilot"> <img src="https://img.shields.io/badge/MuJoCo-12304a?style=flat-square" alt="MuJoCo"> <img src="https://img.shields.io/badge/Isaac_Lab-12304a?style=flat-square&logo=nvidia&logoColor=white" alt="Isaac Lab"> <img src="https://img.shields.io/badge/Gazebo-12304a?style=flat-square" alt="Gazebo"></td></tr>
+<tr><td><b>Learning</b></td><td><img src="https://img.shields.io/badge/PPO-12304a?style=flat-square" alt="PPO"> <img src="https://img.shields.io/badge/SAC-12304a?style=flat-square" alt="SAC"> <img src="https://img.shields.io/badge/TD3-12304a?style=flat-square" alt="TD3"> <img src="https://img.shields.io/badge/Imitation_learning-12304a?style=flat-square" alt="Imitation learning"> <img src="https://img.shields.io/badge/PyTorch-12304a?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"> <img src="https://img.shields.io/badge/JAX-12304a?style=flat-square" alt="JAX"></td></tr>
+<tr><td><b>Embedded</b></td><td><img src="https://img.shields.io/badge/STM32-12304a?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32"> <img src="https://img.shields.io/badge/C%2B%2B-12304a?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/Jetson-12304a?style=flat-square&logo=nvidia&logoColor=white" alt="Jetson"> <img src="https://img.shields.io/badge/Raspberry_Pi-12304a?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi"></td></tr>
+<tr><td><b>Languages</b></td><td>English (C1), French, Arabic</td></tr>
+</table>
 
 ## Contact
 
