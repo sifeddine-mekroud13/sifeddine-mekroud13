@@ -29,12 +29,19 @@ Also: RL locomotion for a Unitree Go1 at the IBISC lab, deployed on the real rob
 
 ### Stallion VTOL drone
 
-Electronics integration on **Stallion**, a collaborative tilt-rotor VTOL fixed-wing drone for autonomous navigation, running PX4: two tilting front motors and a tail motor for vertical take-off and landing, then fixed-wing cruise. I integrated and wired the onboard electronics around the PX4 flight controller.
+Onboard electronics of **Stallion**, a 3D-printed tilt-rotor VTOL fixed-wing UAV running ArduPilot (QuadPlane), built for vision-based precision landing: two tilting front motors and a tail motor for vertical take-off and landing, then fixed-wing cruise. I integrated and wired the flight controller, GNSS and compass, propulsion, tilt servos, radio link and Raspberry Pi companion computer.
+
+<p>
+  <img src="https://raw.githubusercontent.com/sifeddine-mekroud13/stallion-vtol/main/stallion_top.jpg" alt="Stallion VTOL, top view" width="55%">
+  <img src="https://raw.githubusercontent.com/sifeddine-mekroud13/stallion-vtol/main/stallion_build.jpg" alt="Stallion fuselage during assembly" width="30%">
+</p>
+
+**[Project repo: hardware, wiring and integration notes](https://github.com/sifeddine-mekroud13/stallion-vtol)**
 
 ## Skills
 
 - **Control:** PID, MPC, LQR, MPPI, system identification, Kalman filters (EKF, UKF)
-- **Robotics:** ROS 2, MoveIt 2, PX4, ArduPilot, MuJoCo, Isaac Lab, Gazebo
+- **Robotics:** ROS 2, MoveIt 2, ArduPilot, MuJoCo, Isaac Lab, Gazebo
 - **Learning:** reinforcement learning (PPO, SAC, TD3), imitation learning, PyTorch, JAX
 - **Embedded:** STM32, C++, Jetson, Raspberry Pi
 - **Languages:** English (C1), French, Arabic
