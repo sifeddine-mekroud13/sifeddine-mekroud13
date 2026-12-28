@@ -30,9 +30,12 @@ I build physical AI end to end: robot learning (RL, imitation, sim-to-real) in I
 <td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/reference-gas-compression-twin"><img src="images/twin.png" alt="Gas compressor digital twin" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/reference-gas-compression-twin">Gas compressor digital twin</a></b><br>Simulated plant, control, OPC UA, health tracking</td>
 <td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/voice-controlled-robot"><img src="images/voice.gif" alt="Voice-controlled robot" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/voice-controlled-robot">Voice-controlled robot</a></b><br>Local Whisper and LLM, validator before any motion</td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/cifar100-pruning-distillation"><img src="images/prune.png" alt="Network pruning and distillation" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/cifar100-pruning-distillation">Network pruning and distillation</a></b><br>ResNet-34 at half the MACs, same CIFAR-100 accuracy, 1.6x faster</td>
+<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/wrapped-pallet-open-vocab-test"><img src="images/pallet.jpg" alt="Wrapped pallet detection" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/wrapped-pallet-open-vocab-test">Wrapped pallet detection</a></b><br>Zero-shot open-vocabulary detection with Grounding DINO</td>
+<td width="33%" valign="top"><a href="https://doi.org/10.1007/978-3-031-80301-7_37"><img src="images/leak.png" alt="Pipeline leak detection drone" width="100%"></a><br><b><a href="https://doi.org/10.1007/978-3-031-80301-7_37">Pipeline leak detection drone</a></b><br>BSc project, published by Springer (IC-AIRES 2024)</td>
+</tr>
 </table>
-
-Also: [network pruning and distillation](https://github.com/sifeddine-mekroud13/cifar100-pruning-distillation) (ResNet-34 at half the MACs), [zero-shot wrapped-pallet detection](https://github.com/sifeddine-mekroud13/wrapped-pallet-open-vocab-test) (Grounding DINO), and a [Springer paper](https://doi.org/10.1007/978-3-031-80301-7_37) on drone-based pipeline leak detection.
 
 ## Skills
 
