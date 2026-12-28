@@ -12,27 +12,48 @@ I build physical AI end to end: robot learning (RL, imitation, sim-to-real) in I
 
 **Looking for a 6-month end-of-studies internship from February 2027** in robotics, robot learning, control or physical AI.
 
-## Selected projects
+**Currently:** RL locomotion on the Go1 at the IBISC lab (next: a backflip) · world models for fast, precise docking · M2 coursework in Paris.
+
+## Highlights
+
+<img src="images/highlights.svg" alt="Highlights" width="100%">
+
+## Featured
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://drive.google.com/drive/folders/1KnbtlJ9zQqbEdtKtn24zX3GuOyihPNEv?usp=drive_link"><img src="images/go1.png" alt="Go1: RL from sim to the real robot" width="100%"></a><br><b><a href="https://drive.google.com/drive/folders/1KnbtlJ9zQqbEdtKtn24zX3GuOyihPNEv?usp=drive_link">Go1: RL from sim to the real robot</a></b><br>Isaac Lab, recurrent PPO, real-time C++ on the robot; beats the stock controller on turn rate</td>
-<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/g1-punch-slip"><img src="images/g1.gif" alt="Humanoid punch slipping" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/g1-punch-slip">Humanoid punch slipping</a></b><br>Unitree G1 reacting to webcam punches and voice, real time on a CPU</td>
-<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/rail-inspection-robot"><img src="images/rail.gif" alt="Rail inspection robot" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/rail-inspection-robot">Rail inspection robot</a></b><br>ROS 2, Gazebo, MoveIt Servo, Kalman tracking</td>
+<td width="50%" valign="top"><a href="https://drive.google.com/drive/folders/1KnbtlJ9zQqbEdtKtn24zX3GuOyihPNEv?usp=drive_link"><img src="images/go1.png" alt="Unitree Go1: RL from simulation to the real robot" width="100%"></a><br><b><a href="https://drive.google.com/drive/folders/1KnbtlJ9zQqbEdtKtn24zX3GuOyihPNEv?usp=drive_link">Unitree Go1: RL from simulation to the real robot</a></b><br>Recurrent PPO in Isaac Lab on 4,096 robots, rule-based gait constraints, real-time C++ on the onboard Jetson. On hardware: 106 % of the commanded turn rate vs 75 % for the stock controller.</td>
+<td width="50%" valign="top"><a href="https://github.com/sifeddine-mekroud13/g1-punch-slip"><img src="images/g1.gif" alt="Unitree G1 humanoid: live punch slipping and voice commands" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/g1-punch-slip">Unitree G1 humanoid: live punch slipping and voice commands</a></b><br>Webcam pose + on-device speech drive a whole-body tracking policy through a state machine. 76 slips in 167 s with 0 falls, 38 ms from camera frame to command, all on a laptop CPU.</td>
 </tr>
+</table>
+
+## Robot learning and AI
+
+<table>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/forklift-precision-docking-rl"><img src="images/forklift.gif" alt="Forklift docking with deep RL" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/forklift-precision-docking-rl">Forklift docking with deep RL</a></b><br>Master's thesis: SAC, TD3, PPO, DDPG vs PD, PID, MPC; MuJoCo to Gazebo</td>
+<td width="25%" valign="top"><a href="https://github.com/sifeddine-mekroud13/forklift-precision-docking-rl"><img src="images/forklift.gif" alt="Forklift docking with deep RL" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/forklift-precision-docking-rl">Forklift docking with deep RL</a></b><br>Master's thesis: SAC, TD3, PPO, DDPG vs classical control; 87.8 % success, MuJoCo to Gazebo</td>
+<td width="25%" valign="top"><a href="https://github.com/sifeddine-mekroud13/voice-controlled-robot"><img src="images/voice.gif" alt="Voice-controlled robot" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/voice-controlled-robot">Voice-controlled robot</a></b><br>Local Whisper + LLM, grounding validator before any motion</td>
+<td width="25%" valign="top"><a href="https://github.com/sifeddine-mekroud13/cifar100-pruning-distillation"><img src="images/prune.png" alt="Pruning and distillation" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/cifar100-pruning-distillation">Pruning and distillation</a></b><br>ResNet-34 accuracy at half the MACs, 1.6x faster</td>
+<td width="25%" valign="top"><a href="https://github.com/sifeddine-mekroud13/wrapped-pallet-open-vocab-test"><img src="images/pallet.jpg" alt="Wrapped pallet detection" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/wrapped-pallet-open-vocab-test">Wrapped pallet detection</a></b><br>Zero-shot open-vocabulary detection, Grounding DINO</td>
+</tr>
+</table>
+
+## Industrial robotics and digital twins
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/rail-inspection-robot"><img src="images/rail.gif" alt="Rail inspection robot" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/rail-inspection-robot">Rail inspection robot</a></b><br>Cobot on a moving trolley: RGB-D detection, Kalman tracking, MoveIt Servo</td>
+<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/deltarobot"><img src="images/delta.gif" alt="Delta robot with vision sorting" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/deltarobot">Delta robot with vision sorting</a></b><br>Modelling and software lead: MuJoCo, ROS 2, 60 picks/min</td>
+<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/reference-gas-compression-twin"><img src="images/twin.png" alt="Gas compressor digital twin" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/reference-gas-compression-twin">Gas compressor digital twin</a></b><br>Physics model, anti-surge control, OPC UA, health tracking</td>
+</tr>
+</table>
+
+## Aerial robotics
+
+<table>
+<tr>
 <td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/Quadrotor-STM32-Flight-Control"><img src="images/quad.jpg" alt="Quadrotor flight controller" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/Quadrotor-STM32-Flight-Control">Quadrotor flight controller</a></b><br>Bare-metal STM32F411, IMU fusion, attitude control</td>
-<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/stallion-vtol"><img src="images/stallion.jpg" alt="Stallion tilt-rotor VTOL" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/stallion-vtol">Stallion tilt-rotor VTOL</a></b><br>Onboard electronics, ArduPilot QuadPlane</td>
-</tr>
-<tr>
-<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/deltarobot"><img src="images/delta.gif" alt="Delta robot with vision sorting" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/deltarobot">Delta robot with vision sorting</a></b><br>Team project, modelling and software lead: MuJoCo, ROS 2, CAD, wiring</td>
-<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/reference-gas-compression-twin"><img src="images/twin.png" alt="Gas compressor digital twin" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/reference-gas-compression-twin">Gas compressor digital twin</a></b><br>Simulated plant, control, OPC UA, health tracking</td>
-<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/voice-controlled-robot"><img src="images/voice.gif" alt="Voice-controlled robot" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/voice-controlled-robot">Voice-controlled robot</a></b><br>Local Whisper and LLM, validator before any motion</td>
-</tr>
-<tr>
-<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/cifar100-pruning-distillation"><img src="images/prune.png" alt="Network pruning and distillation" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/cifar100-pruning-distillation">Network pruning and distillation</a></b><br>ResNet-34 at half the MACs, same CIFAR-100 accuracy, 1.6x faster</td>
-<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/wrapped-pallet-open-vocab-test"><img src="images/pallet.jpg" alt="Wrapped pallet detection" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/wrapped-pallet-open-vocab-test">Wrapped pallet detection</a></b><br>Zero-shot open-vocabulary detection with Grounding DINO</td>
+<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/stallion-vtol"><img src="images/stallion.jpg" alt="Stallion tilt-rotor VTOL" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/stallion-vtol">Stallion tilt-rotor VTOL</a></b><br>Onboard electronics integration, ArduPilot QuadPlane</td>
 <td width="33%" valign="top"><a href="https://doi.org/10.1007/978-3-031-80301-7_37"><img src="images/leak.png" alt="Pipeline leak detection drone" width="100%"></a><br><b><a href="https://doi.org/10.1007/978-3-031-80301-7_37">Pipeline leak detection drone</a></b><br>BSc project, published by Springer (IC-AIRES 2024)</td>
 </tr>
 </table>
@@ -46,6 +67,14 @@ I build physical AI end to end: robot learning (RL, imitation, sim-to-real) in I
 <tr><td><b>Embedded</b></td><td><img src="https://img.shields.io/badge/STM32-12304a?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32"> <img src="https://img.shields.io/badge/C%2B%2B-12304a?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/Jetson-12304a?style=flat-square&logo=nvidia&logoColor=white" alt="Jetson"> <img src="https://img.shields.io/badge/Raspberry_Pi-12304a?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi"> <img src="https://img.shields.io/badge/Docker-12304a?style=flat-square&logo=docker&logoColor=white" alt="Docker"></td></tr>
 <tr><td><b>Languages</b></td><td>English (C1), French, Arabic</td></tr>
 </table>
+
+## Education
+
+| | | |
+|---|---|---|
+| **M2 Mechatronics, Machine Vision and AI** | Université Paris-Saclay | 2026 - 2027 |
+| **Master's in Control Engineering** | IGEE (ex-INELEC), Algeria | 2024 - 2026 |
+| **Bachelor's in Electrical and Electronic Engineering** | IGEE (ex-INELEC), Algeria | 2021 - 2024 |
 
 ## Contact
 
