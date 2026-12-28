@@ -7,30 +7,29 @@ I design controllers, validate them in simulation, then take them to real hardwa
 
 ## Selected projects
 
-| Project | What it shows |
-| --- | --- |
-| [Quadrotor STM32 flight control](https://github.com/sifeddine-mekroud13/Quadrotor-STM32-Flight-Control) | Bare-metal flight controller on an STM32F411: IMU fusion, attitude control, host tests and flight sim |
-| [Forklift precision docking with deep RL](https://github.com/sifeddine-mekroud13/forklift-precision-docking-rl) | Master's thesis: SAC, TD3, PPO, DDPG vs PD, PID and MPC, sim-to-sim transfer to ROS 2 / Gazebo |
-| [Delta robot with vision sorting](https://github.com/sifeddine-mekroud13/deltarobot) | Team project (modelling and software lead): MuJoCo, ROS 2, CAD and wiring |
-| [Rail inspection robot](https://github.com/sifeddine-mekroud13/rail-inspection-robot) | Cobot on a rail trolley: ROS 2, Gazebo, MoveIt Servo, Kalman tracking, latency compensation |
-| [Gas compressor digital twin](https://github.com/sifeddine-mekroud13/reference-gas-compression-twin) | Simulated plant, control, OPC UA data flow, health tracking |
-| [Wrapped pallet detection](https://github.com/sifeddine-mekroud13/wrapped-pallet-open-vocab-test) | Zero-shot open-vocabulary detection with Grounding DINO |
-| [Humanoid punch slipping](https://github.com/sifeddine-mekroud13/g1-punch-slip) | Simulated Unitree G1 reacting to webcam punches and voice commands, real time on a CPU |
-| [Network pruning and distillation](https://github.com/sifeddine-mekroud13/cifar100-pruning-distillation) | ResNet-34 at half the MACs with the same CIFAR-100 accuracy, 3 seeds |
-| [Voice-controlled robot](https://github.com/sifeddine-mekroud13/voice-controlled-robot) | Local Whisper and LLM, with a validator before any motion |
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/rail-inspection-robot"><img src="images/rail.gif" alt="Rail inspection robot" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/rail-inspection-robot">Rail inspection robot</a></b><br>ROS 2, Gazebo, MoveIt Servo, Kalman tracking</td>
+<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/Quadrotor-STM32-Flight-Control"><img src="images/quad.jpg" alt="Quadrotor flight controller" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/Quadrotor-STM32-Flight-Control">Quadrotor flight controller</a></b><br>Bare-metal STM32F411, IMU fusion, attitude control</td>
+<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/deltarobot"><img src="images/delta.gif" alt="Delta robot with vision sorting" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/deltarobot">Delta robot with vision sorting</a></b><br>Team project, modelling and software lead: MuJoCo, ROS 2, CAD, wiring</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/forklift-precision-docking-rl"><img src="images/forklift.gif" alt="Forklift docking with deep RL" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/forklift-precision-docking-rl">Forklift docking with deep RL</a></b><br>Master's thesis: SAC, TD3, PPO, DDPG vs PD, PID, MPC; MuJoCo to Gazebo</td>
+<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/g1-punch-slip"><img src="images/g1.gif" alt="Humanoid punch slipping" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/g1-punch-slip">Humanoid punch slipping</a></b><br>Unitree G1 reacting to webcam punches and voice, real time on a CPU</td>
+<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/reference-gas-compression-twin"><img src="images/twin.png" alt="Gas compressor digital twin" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/reference-gas-compression-twin">Gas compressor digital twin</a></b><br>Simulated plant, control, OPC UA, health tracking</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/cifar100-pruning-distillation"><img src="images/prune.png" alt="Network pruning and distillation" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/cifar100-pruning-distillation">Network pruning and distillation</a></b><br>ResNet-34 at half the MACs, same CIFAR-100 accuracy</td>
+<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/voice-controlled-robot"><img src="images/voice.gif" alt="Voice-controlled robot" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/voice-controlled-robot">Voice-controlled robot</a></b><br>Local Whisper and LLM, validator before any motion</td>
+<td width="33%" valign="top"><a href="https://github.com/sifeddine-mekroud13/wrapped-pallet-open-vocab-test"><img src="images/pallet.jpg" alt="Wrapped pallet detection" width="100%"></a><br><b><a href="https://github.com/sifeddine-mekroud13/wrapped-pallet-open-vocab-test">Wrapped pallet detection</a></b><br>Zero-shot detection with Grounding DINO</td>
+</tr>
+</table>
 
 Also: RL locomotion for a Unitree Go1 at the IBISC lab, deployed on the real robot ([video](https://drive.google.com/drive/folders/1KnbtlJ9zQqbEdtKtn24zX3GuOyihPNEv?usp=drive_link)), and a [Springer paper](https://doi.org/10.1007/978-3-031-80301-7_37) on drone-based pipeline leak detection.
 
 ### Stallion VTOL drone
 
 Electronics integration on **Stallion**, a collaborative tilt-rotor VTOL fixed-wing drone for autonomous navigation, running PX4: two tilting front motors and a tail motor for vertical take-off and landing, then fixed-wing cruise. I integrated and wired the onboard electronics around the PX4 flight controller.
-
-<p>
-  <img src="stallion/stallion_flight.jpg" alt="Stallion VTOL in flight" width="62%">
-  <img src="stallion/stallion_build.jpg" alt="Stallion fuselage during assembly" width="30%">
-</p>
-
-**[Full project page with configuration details and more photos](https://github.com/sifeddine-mekroud13/sifeddine-mekroud13/tree/main/stallion)**
 
 ## Skills
 
