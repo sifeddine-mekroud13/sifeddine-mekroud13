@@ -70,7 +70,7 @@ As president of the Inelectronics Student Club (IGEE), I co-organised **ISCraft 
 <tr>
 <td width="33%" valign="top"><img src="images/isc_comp.jpg" alt="Screw-driving challenge" width="100%"><br><b>Screw-driving challenge</b><br>Arms had to drive two screws to depth (5 mm pitch), ideally with a dedicated gripper</td>
 <td width="33%" valign="top"><img src="images/isc_arm.jpg" alt="Pyramid-building challenge" width="100%"><br><b>Pyramid-building challenge</b><br>Autonomous stacking of a three-layer pyramid from loose blocks</td>
-<td width="33%" valign="top"><img src="images/isc_screw.jpg" alt="The club's competition arm" width="100%"><br><b>A competing arm up close</b><br>Servo-driven arm with 3D-printed links; arms were capped at a 30 × 30 cm base and 120 cm reach</td>
+<td width="33%" valign="top"><img src="images/isc_screw.jpg" alt="The club's competition arm" width="100%"><br><b>A competing arm up close</b><br>Servo-driven arm with 3D-printed links; arms were capped at a 30 × 30 cm base and 120 cm length</td>
 </tr>
 </table>
 
