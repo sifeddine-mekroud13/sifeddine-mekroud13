@@ -1,4 +1,4 @@
-<img src="images/banner.svg" alt="Sifeddine Mekroud, robotics and AI engineer" width="100%">
+<img src="images/banner-v2.svg" alt="Sifeddine Mekroud, robotics and AI engineer" width="100%">
 
 <p align="center">
 <a href="https://www.linkedin.com/in/sifeddine-mekroud-67b4aa23a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn"></a>
