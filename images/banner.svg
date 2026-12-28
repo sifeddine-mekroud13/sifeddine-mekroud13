@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-label="Sifeddine Mekroud, control and robotics engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-label="Sifeddine Mekroud, robotics and AI engineer">
 <defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#12304a"/></linearGradient>
 <linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#0b1220"/><stop offset=".55" stop-color="#0b1220" stop-opacity="0"/></linearGradient>
 <clipPath id="c"><rect width="1200" height="260" rx="14"/></clipPath></defs>
@@ -9,5 +9,5 @@
 <path d="M925 234H995" stroke="#e6edf3" stroke-width="8" stroke-linecap="round"/>
 <g fill="#0b1220" stroke="#f0883e" stroke-width="4"><circle cx="960" cy="196" r="9"/><circle cx="1010" cy="112" r="9"/><circle cx="1098" cy="84" r="8"/></g><circle cx="1128" cy="128" r="6" fill="#39c5cf"/>
 <g font-family="Segoe UI,Helvetica,Arial,sans-serif"><text x="56" y="122" font-size="54" font-weight="700" fill="#f0f6fc">Sifeddine Mekroud</text>
-<text x="58" y="166" font-size="25" fill="#39c5cf">Control and robotics engineer</text>
-<text x="58" y="202" font-size="19" fill="#a9bccb">Drones · legged robots · industrial arms</text></g></g></svg>
+<text x="58" y="166" font-size="25" fill="#39c5cf">Robotics and AI engineer</text>
+<text x="58" y="202" font-size="19" fill="#a9bccb">Physical AI · robot learning · sim-to-real · digital twins</text></g></g></svg>

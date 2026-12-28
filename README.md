@@ -1,4 +1,4 @@
-<img src="images/banner.svg" alt="Sifeddine Mekroud, control and robotics engineer" width="100%">
+<img src="images/banner.svg" alt="Sifeddine Mekroud, robotics and AI engineer" width="100%">
 
 <p align="center">
 <a href="https://www.linkedin.com/in/sifeddine-mekroud-67b4aa23a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn"></a>
@@ -7,8 +7,8 @@
 <a href="https://doi.org/10.1007/978-3-031-80301-7_37"><img src="https://img.shields.io/badge/Springer_paper-12304a?style=flat-square" alt="Springer paper"></a>
 </p>
 
-Control and robotics engineer, M2 MMVAI (Mechatronics, Machine Vision and AI) at Université Paris-Saclay, after a Master's in Control Engineering.
-I take robots from simulation to real operation: robot learning in Isaac Lab and MuJoCo, real-time code on the robot, ROS 2 integration and digital twins.
+Robotics and AI engineer, M2 MMVAI (Mechatronics, Machine Vision and AI) at Université Paris-Saclay, after a Master's in Control Engineering.
+I build physical AI end to end: robot learning (RL, imitation, sim-to-real) in Isaac Lab and MuJoCo, real-time control on the robot, ROS 2 integration and digital twins.
 
 **Looking for a 6-month end-of-studies internship from February 2027** in robotics, robot learning, control or physical AI.
 
